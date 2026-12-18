@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Garden - Toko Bunga Hias & Jasa Pembuatan Taman</title>
+    <meta name="description" content="Green Garden - Good Decision For Your Garden. Toko bunga hias, tanaman hias, dan jasa pembuatan taman minimalis & tropis.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar Floating Pill -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.jpg" alt="Green Garden Logo" class="nav-logo">
+                <span class="brand-name">GREEN GARDEN</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Beranda</a>
+                <a href="#layanan" class="nav-link">Layanan</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
+                <a href="#shop" class="nav-link">Shop</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Ganti Tema Terang/Gelap" title="Ganti Mode Tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="cart-btn" id="cartToggle" aria-label="Buka Keranjang Belanja">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-tag"><i class="fa-solid fa-leaf"></i> Good Decision For Your Garden</span>
+                <h1>Toko Bunga Hias &<br><span>Jasa Pembuatan Taman</span></h1>
+                <p>Hadirkan suasana asri, sejuk, dan elegan di rumah maupun ruang usaha Anda bersama koleksi tanaman pilihan dan desain taman minimalis tropis.</p>
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn btn-primary"><i class="fa-solid fa-store"></i> Belanja Sekarang</a>
+                    <a href="https://wa.me/6287774137957?text=Halo%20Green%20Garden%2C%20saya%20ingin%20konsultasi%20jasa%20pembuatan%20taman." target="_blank" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Konsultasi Taman</a>
+                </div>
+            </div>
+            <div class="hero-banner-wrapper">
+                <img src="images/banner.jpg" alt="Green Garden Banner" class="hero-banner-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Unggulan -->
+    <section class="services" id="layanan">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Layanan Kami</span>
+                <h2>Solusi Lengkap Keindahan Taman Anda</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3>Tanaman & Bunga Hias</h3>
+                    <p>Berbagai pilihan tanaman hias indoor, outdoor, dan bonsai segar berkualitas pilihan.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-tree"></i></div>
+                    <h3>Desain Taman Minimalis & Tropis</h3>
+                    <p>Jasa perancangan dan pembuatan taman rumah, kantor, maupun area kolam sesuai konsep Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Taman Kering & Bonsai</h3>
+                    <p>Penataan bonsai, batu koral, taman dinding kayu, serta taman vertikal kolam renang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Foto Taman & Tanaman -->
+    <section class="gallery" id="galeri">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portofolio & Koleksi</span>
+                <h2>Galeri Taman & Tanaman</h2>
+                <p>Koleksi foto taman minimalis, bonsai, dan tanaman hias pilihan dari Green Garden.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/taman-sudut-minimalis.jpg" alt="Taman Sudut Minimalis">
+                    <div class="gallery-caption">Taman Sudut Minimalis & Batu Koral</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/taman-panel-kayu.jpg" alt="Taman Panel Kayu">
+                    <div class="gallery-caption">Taman Tropis Panel Kayu</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/taman-dinding-batu.jpg" alt="Taman Dinding Batu">
+                    <div class="gallery-caption">Taman Dinding Batu</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/bonsai-galeri-kaca.jpg" alt="Bonsai Taman Dalam Kaca">
+                    <div class="gallery-caption">Bonsai Taman Dalam Kaca</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pot-monstera.jpg" alt="Monstera Pot Terrazzo">
+                    <div class="gallery-caption">Monstera Pot Terrazzo</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pot-calathea.jpg" alt="Calathea Pot Terrazzo">
+                    <div class="gallery-caption">Calathea Pot Terrazzo</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pot-anthurium-1.jpg" alt="Anthurium Daun Panjang Pot Terrazzo">
+                    <div class="gallery-caption">Anthurium Daun Panjang Pot Terrazzo</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pot-anthurium-2.jpg" alt="Anthurium Pot Terrazzo">
+                    <div class="gallery-caption">Anthurium Pot Terrazzo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Katalog Pilihan</span>
+                <h2>Shop Green Garden</h2>
+                <p>Pilih tanaman atau paket taman favorit Anda, lalu checkout langsung melalui WhatsApp.</p>
+            </div>
+
+            <!-- Filter Kategori -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="tanaman">Tanaman & Bonsai</button>
+                <button class="filter-btn" data-filter="taman">Paket Taman</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="productGrid">
+                <!-- Produk di-render oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner CTA -->
+    <section class="cta-section">
+        <div class="container cta-box">
+            <div class="cta-text">
+                <h2>Ingin Konsultasi Desain Taman Impian?</h2>
+                <p>Tim Green Garden siap membantu survei dan memberikan estimasi biaya terbaik untuk Anda.</p>
+            </div>
+            <a href="https://wa.me/6287774137957?text=Halo%20Green%20Garden%2C%20saya%20tertarik%20dengan%20jasa%20pembuatan%20taman." target="_blank" class="btn btn-gold">
+                <i class="fa-brands fa-whatsapp"></i> Chat WhatsApp Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer (Tanpa menu navigasi tengah & tanpa nomor WA / alamat) -->
+    <footer class="footer" id="kontak">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.jpg" alt="Green Garden Logo" class="footer-logo">
+                    <h3>GREEN GARDEN</h3>
+                </div>
+                <p class="tagline">Good Decision For Your Garden</p>
+                <p class="footer-desc">Toko bunga hias, tanaman pilihan, dan jasa pembuatan taman minimalis & tropis terpercaya.</p>
+            </div>
+
+            <div class="footer-social-wrap">
+                <h4>Ikuti & Hubungi Kami</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/6287774137957" target="_blank" class="social-icon wa" aria-label="WhatsApp" title="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/greengardennn_" target="_blank" class="social-icon ig" rel="noopener" aria-label="Instagram" title="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@greengardenn_" target="_blank" class="social-icon tt" rel="noopener" aria-label="TikTok" title="TikTok">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Green Garden. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer / Modal -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Keranjang Belanja</h3>
+            <button class="close-cart" id="closeCart" aria-label="Tutup Keranjang">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <i class="fa-solid fa-basket-shopping"></i>
+                <p>Keranjang Anda masih kosong.</p>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="customer-form">
+                <input type="text" id="customerName" placeholder="Nama Lengkap" required>
+                <textarea id="customerAddress" rows="2" placeholder="Alamat Pengiriman / Catatan"></textarea>
+            </div>
+            <div class="cart-total">
+                <span>Total Estimasi:</span>
+                <strong id="cartTotalPrice">Rp 0</strong>
+            </div>
+            <button class="btn btn-wa-checkout" id="checkoutWaBtn">
+                <i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6287774137957?text=Halo%20Green%20Garden%2C%20saya%20ingin%20bertanya%20tentang%20produk%20Anda." target="_blank" class="float-wa" aria-label="Chat WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Produk ditambahkan ke keranjang!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
